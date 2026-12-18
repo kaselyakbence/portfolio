@@ -68,7 +68,11 @@ const Home = () => {
             <p className="role">{t("home.role")}</p>
             <div className="resume">
               <button>
-                <a href={cvFile} download={cvFile}>
+                <a
+                  href={`/assets/CV/${cvFile}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {t("home.resumeButton")}
                 </a>
               </button>
